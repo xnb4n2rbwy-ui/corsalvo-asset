@@ -1,0 +1,15 @@
+{
+  "name": "plemora-animatic",
+  "private": true,
+  "scripts": {
+    "prepare-frames": "rm -rf public && mkdir -p public && cp -r ../frames public/frames",
+    "still": "npm run prepare-frames && remotion still src/index.ts Animatic --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell",
+    "render": "npm run prepare-frames && remotion render src/index.ts Animatic out/plemora-animatic-480p.mp4 --crf=20 --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell"
+  },
+  "dependencies": {
+    "remotion": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
