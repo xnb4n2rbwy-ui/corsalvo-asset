@@ -1,0 +1,117 @@
+<title>Storyboard PLEMORA</title>
+<meta name="claude:search" content="Storyboard and 480p animatic for a vertical 3D animated haircare ad: a talking frizzy hair strand explains why hair turns frizzy and introduces an amber dropper-bottle hair oil. The page plays the animatic in a phone-shaped player, shows the character lineup, and lists sixteen keyframes with timecode, shot, visual, dialogue and sound notes. Also called a shot list, storyboard board or pre-production deck.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--deep:light-dark(#1f3527,#14231a);--deep-ink:#f3ecda;--gold:#e0ac4a;
+--bg:light-dark(#ffffff,#0f1712);--ink:light-dark(#18241c,#e8eee9);--muted:light-dark(#5b665e,#9fb0a4);
+--card:light-dark(#f3f6f2,#17231b);--line:light-dark(#dde5de,#26362b);--warn:light-dark(#fff3dc,#3a2e14);--warn-ink:light-dark(#5a3c06,#f3dca8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--deep);color:var(--deep-ink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 18px;font-weight:800}
+.lead{font-size:17px;max-width:60ch;opacity:.92;margin:0 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:22px 34px;margin:0 0 24px}
+.facts b{display:block;font-size:30px;line-height:1;color:var(--gold)}
+.facts span{font-size:14px;opacity:.85}
+.phone{justify-self:center;width:min(100%,340px);background:#0b0f0c;border-radius:34px;padding:10px;box-shadow:0 24px 60px rgba(0,0,0,.45),inset 0 0 0 2px #2b3a30}
+video{display:block;width:100%;aspect-ratio:9/16;border-radius:26px;background:#000}
+.warn{background:var(--warn);color:var(--warn-ink);border-radius:14px;padding:14px 16px;font-size:15px}
+header .warn{background:rgba(224,172,74,.14);color:var(--deep-ink);border:1px solid rgba(224,172,74,.45)}
+.warn ol{margin:6px 0 0;padding-left:20px}
+.cast{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+.cast img{width:100%;border-radius:16px;display:block}
+.cast ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.cast li{font-size:15px;color:var(--muted)}.cast li b{color:var(--ink)}
+.prod{display:flex;gap:14px;align-items:center;margin-top:18px;font-size:15px}
+.prod img{width:62px;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+.meta{padding:12px 14px 16px;font-size:14px;display:grid;gap:8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.beat{font-weight:800;color:light-dark(#9a6b12,#e0ac4a);font-size:13px}
+.play{font:800 14px Manrope,system-ui,sans-serif;border:0;border-radius:999px;background:var(--deep);color:var(--deep-ink);padding:0 14px;min-height:44px;cursor:pointer}
+.play:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.k{display:block;font-size:13px;color:var(--muted)}
+.dlg{color:light-dark(#24502f,#9fd3ae)}
+.note{background:var(--warn);color:var(--warn-ink);border-radius:10px;padding:8px 10px;font-size:13px}
+footer{font-size:14px;color:var(--muted)}
+@media(max-width:760px){.hero,.cast{grid-template-columns:minmax(0,1fr)}.phone{width:min(100%,300px)}
+.hero{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero>div:first-child{display:contents}
+h1{order:1}.lead{order:2}.phone{order:3;align-self:center;margin-bottom:24px}.facts{order:4;gap:16px 26px}.facts b{font-size:24px}header .warn{order:5}}
+</style>
+
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>PLEMORA: storyboard e animatic dell'ad 3D</h1>
+    <p class="lead">Un capello crespo, stanco dell'ennesima maschera, spiega perché torna crespo e presenta il Velo Compensativo. Formato reel 9:16 per Meta Ads, Instagram Reels e TikTok.</p>
+    <div class="facts">
+      <div><b>1:48</b><span>durata stimata</span></div>
+      <div><b>16</b><span>fotogrammi chiave</span></div>
+      <div><b>10</b><span>scene</span></div>
+      <div><b>480×854</b><span>animatic</span></div>
+    </div>
+    <div class="warn"><b>Da verificare prima della produzione</b>
+      <ol><li>Il flacone riporta «Rosmarino e Cocco – Olio 2 in 1»: il marchio PLEMORA non compare sull'etichetta.</li>
+      <li>La scena 8 attribuisce il Velo Compensativo a glicerina e dimeticone: vanno confermati nell'INCI, altrimenti il claim non regge.</li></ol>
+      <div style="margin-top:6px;font-size:13px;opacity:.85">L'animatic è senza audio: i tempi sono stimati sulla lunghezza dei dialoghi.</div>
+    </div>
+  </div>
+  <div class="phone"><video id="v" controls playsinline preload="metadata" poster="frames/F01.jpg" src="media/animatic.mp4"></video></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Il cast resta lo stesso in ogni scena</h2>
+  <div class="cast">
+    <div><img src="cast.jpg" alt="I nove personaggi affiancati: capello crespo, capello liscio, capello scienziato, 18-MEA, glicerina, dimeticone, maschera, phon e la proprietaria">
+      <div class="prod"><img src="bottle.jpg" alt="Flacone ambrato da 60 ml con contagocce"><div><b>Prodotto:</b> flacone ambrato 60 ml, contagocce, ghiera oro, etichetta crema con fascia verde. Usato come riferimento reale nelle scene 8–10.</div></div>
+    </div>
+    <ul id="cast"></ul>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Tavola: 16 fotogrammi dall'hook alla CTA</h2>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap">Fotogrammi generati con Higgsfield a partire dal foglio del cast; animatic montato con Remotion. Fonte citata in scena 4: Tokunaga et al., «18-MEA and hair appearance», PubMed 20447366.</div></footer>
+
+<script>
+{
+const DATA = /*DATA*/null;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NOTES = {F12:'INCI da verificare: glicerina e dimeticone.', F13:'INCI da verificare: il claim cita glicerina e dimeticone.', F16:'Terzo inferiore libero per il bottone CTA.'};
+document.getElementById('cast').innerHTML = DATA.cast.map(c => `<li><b>${esc(c.name)}</b> — ${esc(c.desc)}</li>`).join('');
+document.getElementById('grid').innerHTML = DATA.frames.map(f => `
+  <article class="card">
+    <img src="frames/${esc(f.id)}.jpg" alt="${esc(f.id)}: ${esc(f.visual)}" loading="lazy">
+    <div class="meta">
+      <div class="top"><div><b>${esc(f.id)}</b> · Scena ${esc(f.scene)}<br><span class="beat">${esc(f.beat)}</span></div>
+        <button class="play" data-t="${esc(f.t.split('-')[0])}" aria-label="Riproduci da ${esc(f.t.split('-')[0])}">▶ ${esc(f.t)}</button></div>
+      <div><span class="k">Personaggi</span>${esc(f.who)}</div>
+      <div><span class="k">Inquadratura</span>${esc(f.shot)}</div>
+      <div><span class="k">Visual</span>${esc(f.visual)}</div>
+      <div class="dlg"><span class="k">Dialogo</span>${esc(f.dialogue)}</div>
+      <div><span class="k">Suoni</span>${esc(f.sfx)}</div>
+      ${NOTES[f.id] ? `<div class="note">${esc(NOTES[f.id])}</div>` : ''}
+    </div>
+  </article>`).join('');
+const v = document.getElementById('v');
+document.getElementById('grid').addEventListener('click', e => {
+  const b = e.target.closest('.play'); if (!b) return;
+  const [m, s] = b.dataset.t.split(':').map(Number);
+  v.currentTime = m * 60 + s + 0.3;
+  v.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center'});
+  v.play().catch(() => {});
+});
+}
+</script>

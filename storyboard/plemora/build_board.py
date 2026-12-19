@@ -11,10 +11,9 @@ NAMES = {
     "dimeticone": "Dimeticone", "maschera": "Maschera", "phon": "Phon", "proprietaria": "Proprietaria",
 }
 NOTES = {
-    "F12": "Rifare: sfondo bosco non coerente; usare luce dorata in studio/bagno. INCI da verificare (glicerina, dimeticone).",
+    "F12": "INCI da verificare: glicerina e dimeticone devono essere negli ingredienti del flacone.",
     "F13": "INCI da verificare: il claim cita glicerina e dimeticone.",
-    "F15": "Capello che fa l'occhiolino poco leggibile: renderlo più evidente.",
-    "F16": "Usare la versione liscia/lucida del capello (ora è ancora crespa). Lasciare spazio al bottone CTA.",
+    "F16": "Lasciare libero il terzo inferiore per il bottone CTA.",
 }
 e = html.escape
 
