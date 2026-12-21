@@ -1,13 +1,14 @@
 import React from 'react';
 import {
-  AbsoluteFill, Composition, Img, Sequence, interpolate, spring,
+  AbsoluteFill, Audio, Composition, Img, Sequence, interpolate, spring,
   staticFile, useCurrentFrame, useVideoConfig,
 } from 'remotion';
 import plan from '../../plan.json';
+import voices from '../../voices/lines.json';
 
-// Animatic of the storyboard: every keyframe held for its time range from plan.json,
-// with a slow push-in, crossfades, running timecode, scene label, overlays and
-// reel-style captions split from the dialogue.
+// Animatic of the storyboard: every keyframe held for its time range from the voice
+// timeline (voices/lines.json), with a slow push-in, crossfades, running timecode,
+// scene label, overlays, the Italian voice track and captions synced to each line.
 
 const FPS = 30;
 const FADE = 8; // frames of crossfade into the next keyframe
@@ -16,11 +17,10 @@ const H = 854;
 
 type Frame = (typeof plan.frames)[number];
 
-const toSec = (s: string) => {
-  const [m, sec] = s.split(':').map(Number);
-  return m * 60 + sec;
-};
-const range = (f: Frame) => f.t.split('-').map(toSec) as [number, number];
+type VoiceLine = (typeof voices.lines)[number];
+const TL = Object.fromEntries(voices.timeline.map((x) => [x.id, x]));
+const range = (f: Frame) => [TL[f.id].start, TL[f.id].end] as [number, number];
+const voiceLinesOf = (f: Frame): VoiceLine[] => voices.lines.filter((l) => l.id.slice(0, 3) === f.id);
 
 const NAMES: Record<string, string> = {
   capello_crespo: 'CAPELLO CRESPO', capello_crespo_after: 'CAPELLO', capello_scienziato: 'CAPELLO SCIENZIATO',
@@ -41,11 +41,16 @@ const parseDialogue = (f: Frame): Line[] => {
 
 type Chunk = {speaker: string; text: string; from: number; to: number};
 
-// Split lines into ~7-word caption chunks, timed in proportion to their word count.
-const chunksFor = (f: Frame, durFrames: number): Chunk[] => {
-  const pieces: {speaker: string; text: string; words: number}[] = [];
-  for (const line of parseDialogue(f)) {
-    // Break at sentence ends first, then into balanced chunks of at most ~7 words.
+// Split each line into ~7-word caption chunks, timed inside that line's real audio
+// (word count proportional), relative to the start of the frame.
+const chunksFor = (f: Frame): Chunk[] => {
+  const [a] = range(f);
+  const vls = voiceLinesOf(f);
+  const out: Chunk[] = [];
+  parseDialogue(f).forEach((line, li) => {
+    const vl = vls[li];
+    if (!vl) return;
+    const pieces: {text: string; words: number}[] = [];
     const sentences = line.text.match(/[^.!?…]+[.!?…]+["'»]?|[^.!?…]+$/g) ?? [line.text];
     for (const s of sentences) {
       const words = s.trim().split(/\s+/).filter(Boolean);
@@ -54,20 +59,20 @@ const chunksFor = (f: Frame, durFrames: number): Chunk[] => {
       const size = Math.ceil(words.length / n);
       for (let i = 0; i < words.length; i += size) {
         const w = words.slice(i, i + size);
-        pieces.push({speaker: line.speaker, text: w.join(' '), words: w.length});
+        pieces.push({text: w.join(' '), words: w.length});
       }
     }
-  }
-  const total = pieces.reduce((a, p) => a + p.words, 0) || 1;
-  const lead = 6;
-  const usable = durFrames - lead - 4;
-  let t = lead;
-  return pieces.map((p) => {
-    const len = Math.max(18, Math.round((p.words / total) * usable));
-    const c = {speaker: p.speaker, text: p.text, from: t, to: Math.min(durFrames, t + len)};
-    t += len;
-    return c;
+    const total = pieces.reduce((acc, p) => acc + p.words, 0) || 1;
+    let t = (vl.start - a) * FPS;
+    const span = vl.dur_proc * FPS;
+    pieces.forEach((p, i) => {
+      const len = (p.words / total) * span;
+      const last = i === pieces.length - 1;
+      out.push({speaker: line.speaker, text: p.text, from: Math.round(t), to: Math.round(t + len + (last ? 6 : 0))});
+      t += len;
+    });
   });
+  return out;
 };
 
 const OVERLAYS: Record<string, {text: string; small?: boolean}> = {
@@ -116,7 +121,7 @@ const Shot: React.FC<{f: Frame; dur: number; first: boolean}> = ({f, dur, first}
           Scopri il Velo Compensativo ›
         </div>
       )}
-      {chunksFor(f, dur).map((c, i) => (
+      {chunksFor(f).map((c, i) => (
         <Sequence key={i} from={c.from} durationInFrames={c.to - c.from} layout="none">
           <Caption c={c} />
         </Sequence>
@@ -149,11 +154,16 @@ const Animatic: React.FC = () => (
         </Sequence>
       );
     })}
+    {voices.lines.map((l) => (
+      <Sequence key={l.id} from={Math.round(l.start * FPS)} layout="none">
+        <Audio src={staticFile(`voices/${l.id}.wav`)} />
+      </Sequence>
+    ))}
     <Clock />
   </AbsoluteFill>
 );
 
-const total = Math.round(range(plan.frames[plan.frames.length - 1])[1] * FPS);
+const total = Math.round(voices.total * FPS);
 
 export const Root: React.FC = () => (
   <Composition id="Animatic" component={Animatic} durationInFrames={total} fps={FPS} width={W} height={H} />

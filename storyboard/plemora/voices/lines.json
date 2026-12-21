@@ -1,0 +1,312 @@
+{
+ "engine": "text2speech_v2 / elevenlabs",
+ "voices": {
+  "capello_crespo": {
+   "name": "Gia",
+   "id": "530df032-c311-483b-a750-cb3c9e1bcdfd"
+  },
+  "capello_scienziato": {
+   "name": "Julian",
+   "id": "95429266-c0ac-4137-a209-63b8812b0f23"
+  },
+  "mea_18": {
+   "name": "Pixie",
+   "id": "0178ef57-ada4-43d9-992b-8d9221045bb4"
+  },
+  "glicerina": {
+   "name": "Skye",
+   "id": "1fb253b8-928b-4d29-a349-f242a71eaddf"
+  },
+  "dimeticone": {
+   "name": "Celine",
+   "id": "57ccb351-84d7-54ba-afd4-26b566ca6023"
+  },
+  "maschera": {
+   "name": "Roxie",
+   "id": "f6448975-768e-4327-b932-1b7c973d58e9"
+  }
+ },
+ "lines": [
+  {
+   "id": "F01",
+   "speaker": "capello_crespo",
+   "text": "Ferma! Un'altra maschera?!",
+   "job_id": "9cea1c9b-0646-4d5b-a666-cef8cfdb9d78",
+   "file": "F01.mp3",
+   "dur": 2.12,
+   "tempo": 1.2,
+   "dur_proc": 1.731,
+   "start": 0.0
+  },
+  {
+   "id": "F02",
+   "speaker": "capello_crespo",
+   "text": "Ma quante altre devi comprartene prima di capire perché continuo a diventare crespo?!",
+   "job_id": "2e671ee9-e282-4834-b588-02d4833cbb5d",
+   "file": "F02.mp3",
+   "dur": 4.99,
+   "tempo": 1.2,
+   "dur_proc": 4.084,
+   "start": 2.071
+  },
+  {
+   "id": "F03",
+   "speaker": "capello_crespo",
+   "text": "Guarda! Mi fai lo shampoo, mi metti il balsamo, mi lasci venti minuti sotto una maschera da quaranta euro… Sotto la doccia sono morbidissimo.",
+   "job_id": "d0da5b4d-3ba5-48cc-9a01-275dcb4f6772",
+   "file": "F03.mp3",
+   "dur": 9.87,
+   "tempo": 1.2,
+   "dur_proc": 8.183,
+   "start": 6.495
+  },
+  {
+   "id": "F04",
+   "speaker": "capello_crespo",
+   "text": "Poi mi asciughi e… eccoci di nuovo!",
+   "job_id": "4ef556a8-30b2-427d-a26d-0a61184ac2f8",
+   "file": "F04.mp3",
+   "dur": 3.47,
+   "tempo": 1.2,
+   "dur_proc": 2.44,
+   "start": 15.018
+  },
+  {
+   "id": "F05",
+   "speaker": "capello_crespo",
+   "text": "E tu cosa pensi? \"Evidentemente ho i capelli troppo secchi…\" Aspetta un attimo… Hai mai guardato cosa sta succedendo sulla mia superficie?",
+   "job_id": "7128524d-c8db-4af6-a318-a3e19c37741a",
+   "file": "F05.mp3",
+   "dur": 10.76,
+   "tempo": 1.2,
+   "dur_proc": 8.041,
+   "start": 18.398
+  },
+  {
+   "id": "F06",
+   "speaker": "capello_scienziato",
+   "text": "Un gruppo di ricercatori giapponesi ha studiato una piccolissima sostanza presente sulla superficie dei tuoi capelli. Si chiama diciotto emme e a. E ha un ruolo molto più importante di quanto immagini.",
+   "job_id": "331eb3f7-29c7-4c72-a62a-4a5876b7b9c5",
+   "file": "F06.mp3",
+   "dur": 12.51,
+   "tempo": 1.13,
+   "dur_proc": 10.912,
+   "start": 26.779
+  },
+  {
+   "id": "F07",
+   "speaker": "mea_18",
+   "text": "Piacere! Sono il tuo impermeabile naturale. Aiuto i tuoi capelli a scorrere gli uni sugli altri, senza creare troppo attrito.",
+   "job_id": "fad560d9-905b-4873-b050-5ef691bfc64c",
+   "file": "F07.mp3",
+   "dur": 9.8,
+   "tempo": 1.15,
+   "dur_proc": 8.428,
+   "start": 38.031
+  },
+  {
+   "id": "F08",
+   "speaker": "mea_18",
+   "text": "Ma dopo tutte queste decolorazioni e trattamenti chimici… Beh, guarda come sono ridotto!",
+   "job_id": "d9b5273c-0a2e-4ee9-a42b-94768d42d5fe",
+   "file": "F08.mp3",
+   "dur": 7.24,
+   "tempo": 1.15,
+   "dur_proc": 6.228,
+   "start": 46.799
+  },
+  {
+   "id": "F09",
+   "speaker": "capello_scienziato",
+   "text": "Quando questo rivestimento si deteriora, la superficie può diventare più ruvida e i capelli più difficili da disciplinare.",
+   "job_id": "bb388812-0483-4620-bead-529e9c8ad2da",
+   "file": "F09.mp3",
+   "dur": 7.24,
+   "tempo": 1.13,
+   "dur_proc": 6.224,
+   "start": 53.367
+  },
+  {
+   "id": "F10",
+   "speaker": "capello_crespo",
+   "text": "Adesso capisci perché appena mi asciughi le tue dita tornano a incastrarsi sulle mie punte?",
+   "job_id": "6a5e2eea-e713-4d7b-b32b-5556b0ce5d56",
+   "file": "F10.mp3",
+   "dur": 4.99,
+   "tempo": 1.2,
+   "dur_proc": 4.089,
+   "start": 59.931
+  },
+  {
+   "id": "F11a",
+   "speaker": "maschera",
+   "text": "Io il mio lavoro l'ho fatto! Ci vediamo al prossimo lavaggio!",
+   "job_id": "b3e267e7-db04-4bb7-87f3-5a8ecc85223f",
+   "file": "F11a.mp3",
+   "dur": 5.64,
+   "tempo": 1.12,
+   "dur_proc": 3.764,
+   "start": 64.36
+  },
+  {
+   "id": "F11b",
+   "speaker": "capello_crespo",
+   "text": "Sì, ma adesso che arriva il phon… chi mi aiuta?!",
+   "job_id": "e4c0a5fd-a465-45e6-b066-489c8e9ec1e0",
+   "file": "F11b.mp3",
+   "dur": 3.4,
+   "tempo": 1.2,
+   "dur_proc": 2.788,
+   "start": 68.374
+  },
+  {
+   "id": "F12a",
+   "speaker": "glicerina",
+   "text": "Io ti aiuto a trattenere l'idratazione!",
+   "job_id": "e36e60bf-d422-4d6b-bb75-c35bdbc19fda",
+   "file": "F12a.mp3",
+   "dur": 2.35,
+   "tempo": 1.12,
+   "dur_proc": 2.064,
+   "start": 71.502
+  },
+  {
+   "id": "F12b",
+   "speaker": "dimeticone",
+   "text": "E io ti avvolgo con un velo leggero, per rendere la tua superficie più liscia e scorrevole!",
+   "job_id": "2fcf5551-2337-44f2-99b3-a51e2cd16c34",
+   "file": "F12b.mp3",
+   "dur": 7.39,
+   "tempo": 1.1,
+   "dur_proc": 6.396,
+   "start": 73.816
+  },
+  {
+   "id": "F13",
+   "speaker": "capello_scienziato",
+   "text": "È così che funziona il Velo Compensativo di Plemora. Due azioni che lavorano insieme. Idrata e sigilla.",
+   "job_id": "14b7b87b-e374-4937-990f-31f156717a12",
+   "file": "F13.mp3",
+   "dur": 7.0,
+   "tempo": 1.13,
+   "dur_proc": 6.118,
+   "start": 80.552
+  },
+  {
+   "id": "F14",
+   "speaker": "capello_crespo",
+   "text": "Tutto quello che devi fare è applicarlo sulle lunghezze e sulle punte dopo la doccia, senza risciacquare. Poi asciugami come fai sempre.",
+   "job_id": "a0ab41f1-5eaf-459c-8488-92d34ac54964",
+   "file": "F14.mp3",
+   "dur": 8.91,
+   "tempo": 1.2,
+   "dur_proc": 7.234,
+   "start": 87.51
+  },
+  {
+   "id": "F15",
+   "speaker": "capello_crespo",
+   "text": "Ehi… quello puoi anche lasciarlo a casa oggi.",
+   "job_id": "2f0a8879-04d4-487f-b5ef-e8346e33ee27",
+   "file": "F15.mp3",
+   "dur": 3.55,
+   "tempo": 1.2,
+   "dur_proc": 2.892,
+   "start": 95.084
+  },
+  {
+   "id": "F16",
+   "speaker": "capello_crespo",
+   "text": "Quindi, prima di comprare l'ennesima maschera… Clicca qui sotto e scopri come funziona il Velo Compensativo di Plemora. E fidati… te lo sto chiedendo io.",
+   "job_id": "1af689ac-a57d-4a42-9c4c-268ff7932673",
+   "file": "F16.mp3",
+   "dur": 11.65,
+   "tempo": 1.2,
+   "dur_proc": 9.434,
+   "start": 98.316
+  }
+ ],
+ "timeline": [
+  {
+   "id": "F01",
+   "start": 0.0,
+   "end": 1.951
+  },
+  {
+   "id": "F02",
+   "start": 1.951,
+   "end": 6.375
+  },
+  {
+   "id": "F03",
+   "start": 6.375,
+   "end": 14.898
+  },
+  {
+   "id": "F04",
+   "start": 14.898,
+   "end": 18.278
+  },
+  {
+   "id": "F05",
+   "start": 18.278,
+   "end": 26.659
+  },
+  {
+   "id": "F06",
+   "start": 26.659,
+   "end": 37.911
+  },
+  {
+   "id": "F07",
+   "start": 37.911,
+   "end": 46.679
+  },
+  {
+   "id": "F08",
+   "start": 46.679,
+   "end": 53.247
+  },
+  {
+   "id": "F09",
+   "start": 53.247,
+   "end": 59.811
+  },
+  {
+   "id": "F10",
+   "start": 59.811,
+   "end": 64.24
+  },
+  {
+   "id": "F11",
+   "start": 64.24,
+   "end": 71.382
+  },
+  {
+   "id": "F12",
+   "start": 71.382,
+   "end": 80.432
+  },
+  {
+   "id": "F13",
+   "start": 80.432,
+   "end": 87.39
+  },
+  {
+   "id": "F14",
+   "start": 87.39,
+   "end": 94.964
+  },
+  {
+   "id": "F15",
+   "start": 94.964,
+   "end": 98.196
+  },
+  {
+   "id": "F16",
+   "start": 98.196,
+   "end": 109.57
+  }
+ ],
+ "total": 109.57
+}
