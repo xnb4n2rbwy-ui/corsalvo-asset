@@ -4,7 +4,7 @@
     "aspect_ratio": "9:16",
     "board_resolution": "480x854",
     "fps_target": 30,
-    "duration_target_s": 109.6
+    "duration_target_s": 108.6
   },
   "product_reference": "assets/plemora/flacone-60ml-riferimento.png (flacone ambrato 60 ml, contagocce, ghiera oro, etichetta crema con fascia verde)",
   "style": "Premium stylized 3D animated feature-film look, cinematic lighting with soft rim light, shallow depth of field, realistic hair-fiber micro texture, expressive exaggerated facial acting, sophisticated not childish haircare-brand aesthetic, palette of sage green, warm cream, amber glass and brushed gold accents, vertical 9:16 composition, no captions, no watermark",
@@ -24,7 +24,7 @@
       "id": "F01",
       "scene": 1,
       "beat": "HOOK",
-      "t": "0:00.0-0:02.0",
+      "t": "0:00.0-0:01.7",
       "characters": [
         "capello_crespo",
         "maschera"
@@ -39,7 +39,7 @@
       "id": "F02",
       "scene": 1,
       "beat": "HOOK",
-      "t": "0:02.0-0:06.4",
+      "t": "0:01.7-0:06.1",
       "characters": [
         "capello_crespo"
       ],
@@ -53,7 +53,7 @@
       "id": "F03",
       "scene": 2,
       "beat": "IDENTIFICAZIONE",
-      "t": "0:06.4-0:14.9",
+      "t": "0:06.1-0:14.5",
       "characters": [
         "capello_crespo"
       ],
@@ -67,7 +67,7 @@
       "id": "F04",
       "scene": 2,
       "beat": "IDENTIFICAZIONE",
-      "t": "0:14.9-0:18.3",
+      "t": "0:14.5-0:17.6",
       "characters": [
         "capello_crespo",
         "phon"
@@ -82,7 +82,7 @@
       "id": "F05",
       "scene": 3,
       "beat": "FALSE BELIEF",
-      "t": "0:18.3-0:26.7",
+      "t": "0:17.6-0:26.3",
       "characters": [
         "proprietaria",
         "capello_crespo"
@@ -97,7 +97,7 @@
       "id": "F06",
       "scene": 4,
       "beat": "AUTHORITY",
-      "t": "0:26.7-0:37.9",
+      "t": "0:26.3-0:37.6",
       "characters": [
         "capello_scienziato"
       ],
@@ -111,7 +111,7 @@
       "id": "F07",
       "scene": 5,
       "beat": "ROOT CAUSE",
-      "t": "0:37.9-0:46.7",
+      "t": "0:37.6-0:46.3",
       "characters": [
         "mea_18"
       ],
@@ -125,7 +125,7 @@
       "id": "F08",
       "scene": 5,
       "beat": "ROOT CAUSE",
-      "t": "0:46.7-0:53.2",
+      "t": "0:46.3-0:52.9",
       "characters": [
         "mea_18"
       ],
@@ -139,7 +139,7 @@
       "id": "F09",
       "scene": 6,
       "beat": "AHA MOMENT",
-      "t": "0:53.2-0:59.8",
+      "t": "0:52.9-0:59.5",
       "characters": [
         "capello_scienziato"
       ],
@@ -153,7 +153,7 @@
       "id": "F10",
       "scene": 6,
       "beat": "AHA MOMENT",
-      "t": "0:59.8-1:04.2",
+      "t": "0:59.5-1:03.9",
       "characters": [
         "proprietaria",
         "capello_crespo"
@@ -168,7 +168,7 @@
       "id": "F11",
       "scene": 7,
       "beat": "NEW OPPORTUNITY",
-      "t": "1:04.2-1:11.4",
+      "t": "1:03.9-1:11.6",
       "characters": [
         "maschera",
         "capello_crespo",
@@ -184,7 +184,7 @@
       "id": "F12",
       "scene": 8,
       "beat": "UNIQUE MECHANISM",
-      "t": "1:11.4-1:20.4",
+      "t": "1:11.6-1:20.6",
       "characters": [
         "glicerina",
         "dimeticone",
@@ -200,7 +200,7 @@
       "id": "F13",
       "scene": 8,
       "beat": "UNIQUE MECHANISM",
-      "t": "1:20.4-1:27.4",
+      "t": "1:20.6-1:27.6",
       "characters": [
         "glicerina",
         "dimeticone",
@@ -217,7 +217,7 @@
       "id": "F14",
       "scene": 9,
       "beat": "DEMONSTRATION",
-      "t": "1:27.4-1:35.0",
+      "t": "1:27.6-1:35.5",
       "characters": [
         "proprietaria"
       ],
@@ -231,7 +231,7 @@
       "id": "F15",
       "scene": 9,
       "beat": "FUTURE PACING",
-      "t": "1:35.0-1:38.2",
+      "t": "1:35.5-1:38.3",
       "characters": [
         "capello_crespo_after",
         "proprietaria"
@@ -246,7 +246,7 @@
       "id": "F16",
       "scene": 10,
       "beat": "CTA",
-      "t": "1:38.2-1:49.6",
+      "t": "1:38.3-1:48.6",
       "characters": [
         "capello_crespo_after"
       ],
