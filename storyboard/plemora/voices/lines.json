@@ -308,5 +308,11 @@
    "end": 109.57
   }
  ],
- "total": 109.57
+ "total": 109.57,
+ "cloned_voice": {
+  "name": "Plemora - Capello protagonista",
+  "id": "25270780-ad94-4998-ba91-9502a5e0bd87",
+  "voice_type": "element",
+  "note": "Clonata da registrazione di una voce italiana con consenso; provini in voices/provini/11-13"
+ }
 }
