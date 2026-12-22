@@ -1,0 +1,350 @@
+[
+ {
+  "index": 1,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Low-angle extreme close-up. A huge wave of white creamy hair mask slowly descends from above; the frizzy dark brown hair character throws up its hand in a STOP gesture and recoils in alarm. Handheld camera shake. The frizzy hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "12855447-5f4b-478b-86bf-b8885fa38be8"
+    },
+    {
+     "role": "audio_references",
+     "value": "ac188857-d1c6-4d73-ad6e-055422b09de3"
+    }
+   ]
+  }
+ },
+ {
+  "index": 2,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Medium shot. The frizzy hair character, half covered in mask cream, leans toward camera and points its finger accusingly at the viewer, eyebrows furious, cream dripping off. Slight push-in. The frizzy hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "f30da306-6e12-4e5e-a6c0-fce27dee1f84"
+    },
+    {
+     "role": "audio_references",
+     "value": "91c9ebce-252a-4a62-a116-66137b9826a8"
+    }
+   ]
+  }
+ },
+ {
+  "index": 3,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 9,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Medium shot under the shower. Water streams down, shampoo foam slides off; the hair character, smooth and soft, gestures sarcastically listing things on its fingers, then closes its eyes blissfully enjoying the water. Gentle steam, slow dolly-in. The hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "ed4689fe-35e4-454c-a448-90706cf6cdfa"
+    },
+    {
+     "role": "audio_references",
+     "value": "156c071f-2a6f-4b82-86e7-8505f2b2fb3b"
+    }
+   ]
+  }
+ },
+ {
+  "index": 4,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Medium-wide shot. The black hair dryer blasts hot air from the side; the hair character instantly puffs up into a huge frizzy cloud, shaking in the gust and yelling in frustration. Strong wind, flying strands, quick camera shake. The frizzy hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "2df0635f-b697-49c4-921b-db7ab857f5c1"
+    },
+    {
+     "role": "audio_references",
+     "value": "6725a320-2f53-4dd7-bd2d-7d29cc7bd6f0"
+    }
+   ]
+  }
+ },
+ {
+  "index": 5,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 9,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Over-the-shoulder shot. The woman scrolls hair-mask products on her smartphone; the small frizzy hair character standing on her shoulder rolls its eyes mockingly, then turns to camera and points at its own rough surface, curious. Subtle rack focus. The small frizzy hair character on her shoulder speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "53b7980a-37a6-4563-ac2d-21d6831adee4"
+    },
+    {
+     "role": "audio_references",
+     "value": "19c29666-f836-4c61-81a2-c6ec325b9861"
+    }
+   ]
+  }
+ },
+ {
+  "index": 6,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 12,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Macro shot into a microscopic world of overlapping hair-cuticle scales like pearly roof tiles. The scientist hair character in a lab coat and round glasses walks in, adjusts its glasses and explains calmly to camera with gentle hand gestures. Slow descending camera move, floating particles. The scientist hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "b05c7868-3f1f-46f4-86c0-90066bb0ae64"
+    },
+    {
+     "role": "audio_references",
+     "value": "a4c29a5d-8090-4062-9be3-d95a72503037"
+    }
+   ]
+  }
+ },
+ {
+  "index": 7,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 9,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Medium shot on the cuticle surface. The tiny round golden 18-MEA character in a shiny yellow raincoat waves happily at camera, spins to show off its glossy coat, water droplets sliding off it. Light bouncy motion. The tiny golden raincoat character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "f4a9026c-e31d-49ab-95f2-cda487e015d7"
+    },
+    {
+     "role": "audio_references",
+     "value": "1f26f0f5-dbd7-4176-bc88-ee3f39b0d002"
+    }
+   ]
+  }
+ },
+ {
+  "index": 8,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 7,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Same set, damaged. The golden character's raincoat is torn and faded; bleach droplets and chemical bottles around it; it looks down at its ripped coat, then shrugs sadly at camera. Slow push-in, dim flicker. The tiny golden character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "59e26216-578b-4c59-9445-bec4041f85c4"
+    },
+    {
+     "role": "audio_references",
+     "value": "3cbb4275-5919-43b1-9dc5-0b3266681ad4"
+    }
+   ]
+  }
+ },
+ {
+  "index": 9,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 7,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Split macro. Two rough-surfaced hair strands try to slide past each other and snag like velcro, fibers catching; the scientist hair character points at the problem and explains seriously. Slow lateral camera move. The scientist hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "a582fcec-b121-4210-8f56-5d57557c8eca"
+    },
+    {
+     "role": "audio_references",
+     "value": "464d0ad9-76ae-4702-89e4-51f2466b46a8"
+    }
+   ]
+  }
+ },
+ {
+  "index": 10,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Point-of-view shot. The woman's fingers try to run through the frizzy ends and get stuck; the frizzy hair character looks straight into camera with an 'I told you so' expression and speaks knowingly. The frizzy hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "098c1032-97f2-4a5f-99eb-ad8fb1ef68af"
+    },
+    {
+     "role": "audio_references",
+     "value": "950f9e6f-19f0-401b-a877-fdcaba2d9df0"
+    }
+   ]
+  }
+ },
+ {
+  "index": 11,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 8,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. High angle over the shower drain. The white mask character swirls down the drain waving goodbye cheerfully; behind it the frizzy hair character turns, sees the menacing hair dryer approaching with angry eyes, and panics. Quick whip-pan feel. First the white mask character, then the frizzy hair character, speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "b49d4f71-ef18-424d-8aa9-1429a6141849"
+    },
+    {
+     "role": "audio_references",
+     "value": "18c90425-6dc8-4aa2-b6d0-73f7a42a90b6"
+    }
+   ]
+  }
+ },
+ {
+  "index": 12,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 10,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Heroic product reveal on a bathroom shelf with sage tiles and steam. A golden light beam hits the amber dropper bottle; from the dropper rise the transparent water-drop Glycerin character and the pearly silky veil Dimethicone character, who greet the amazed frizzy hair character. Slow hero push-in, sparkles. First the water-drop character, then the silky veil character, speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "4718134d-8f38-487e-be84-adab4052b859"
+    },
+    {
+     "role": "audio_references",
+     "value": "35ae2351-fd98-44a1-b70a-f02611ae2a37"
+    }
+   ]
+  }
+ },
+ {
+  "index": 13,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 8,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Macro demonstration. The water-drop character holds water droplets inside the hair strand while the silky veil character wraps the strand in a glossy veil; the cuticle scales flatten and shine. The scientist hair character presents proudly. Smooth orbit camera. The scientist hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "7de9cd26-2043-427d-bc5b-73d6bef33d5c"
+    },
+    {
+     "role": "audio_references",
+     "value": "4aefac97-d0b4-4596-a093-b65d14bdd830"
+    }
+   ]
+  }
+ },
+ {
+  "index": 14,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 8,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Medium shot in the bathroom. The woman with damp hair and a towel puts a few drops from the dropper bottle into her palm and smooths it through her lengths and ends, relaxed and smiling. The 60 ml bottle stays clearly visible. Nobody's lips move; she does not speak. Gentle handheld.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "785462e2-546a-47bb-bf22-6990249008f4"
+    }
+   ]
+  }
+ },
+ {
+  "index": 15,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Close-up on a nightstand. The now smooth glossy hair character stands next to a hair tie and gives a thumbs-up to camera with a playful wink; behind, out of focus, the woman with soft shiny dry hair reaches for her bag and leaves the hair tie. Shallow depth of field. The smooth hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "227f5b97-f050-4077-b16f-9b4f107e33db"
+    },
+    {
+     "role": "audio_references",
+     "value": "c2c4c2f0-a541-4c90-94ae-13e596925477"
+    }
+   ]
+  }
+ },
+ {
+  "index": 16,
+  "params": {
+   "model": "seedance_2_5",
+   "mode": "omni_reference",
+   "resolution": "480p",
+   "aspect_ratio": "9:16",
+   "duration": 10,
+   "generate_audio": true,
+   "prompt": "Animate this exact first frame as a shot of a premium stylized 3D animated feature-film commercial (Pixar-quality). Keep every character design, proportions, colors, materials, lighting and set exactly as in the image; keep the product bottle and its label unchanged and readable. Smooth, expressive, cartoon-physics character animation with squash and stretch, natural secondary motion. No text, no subtitles, no captions, no watermark. Frontal packshot. The smooth, satisfied hair character sits next to the amber PLEMORA dropper bottle on a stone podium with rosemary and coconut, looks into camera and talks confidently, then gestures down toward the bottom of the frame. Very slow push-in, soft light; keep the lower third clean. The smooth hair character speaks the dialogue from the reference audio with precise lip-sync, mouth shapes and facial expressions matching every word and emotion; no other character talks.",
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "d74a433b-a415-4889-9dae-483ee3cc5182"
+    },
+    {
+     "role": "audio_references",
+     "value": "574d48cd-182d-4f86-bfca-04b0dbc5b8df"
+    }
+   ]
+  }
+ }
+]

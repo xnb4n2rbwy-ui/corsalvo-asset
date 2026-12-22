@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  AbsoluteFill, Audio, Composition, Img, Sequence, interpolate, spring,
+  AbsoluteFill, Audio, Composition, Img, OffthreadVideo, Sequence, interpolate, spring,
   staticFile, useCurrentFrame, useVideoConfig,
 } from 'remotion';
 import plan from '../../plan.json';
@@ -163,8 +163,68 @@ const Animatic: React.FC = () => (
   </AbsoluteFill>
 );
 
+
+// ---------- Final ad: animated clips (anim/clips) with hard cuts, voices, captions, overlays, CTA ----------
+const FS = 1.5; // final is rendered at 720x1280; the 480x854 layout is scaled up (text stays sharp)
+const FW = 720;
+const FH = 1280;
+
+const FinalShot: React.FC<{f: Frame}> = ({f}) => {
+  const frame = useCurrentFrame();
+  const ov = OVERLAYS[f.id];
+  const ovIn = interpolate(frame, [12, 24], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{backgroundColor: '#000'}}>
+      <OffthreadVideo src={staticFile(`clips/${f.id}.mp4`)} muted style={{width: W, height: H, objectFit: 'cover'}} />
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 55%, rgba(0,0,0,.45) 100%)'}} />
+      {ov && (
+        <div style={{position: 'absolute', left: 18, right: 18, top: ov.small ? 40 : 110, opacity: ovIn, textAlign: 'center',
+          fontSize: ov.small ? 11 : 24, fontWeight: ov.small ? 600 : 900, color: ov.small ? '#e8e1cf' : '#fff',
+          letterSpacing: ov.small ? 0 : 1, textShadow: '0 2px 6px rgba(0,0,0,.9)'}}>{ov.text}</div>
+      )}
+      {f.id === 'F16' && (
+        <div style={{position: 'absolute', left: 60, right: 60, bottom: 74, opacity: ovIn, textAlign: 'center', background: '#2f5d3a',
+          color: '#fff', fontWeight: 800, fontSize: 18, padding: '12px 0', borderRadius: 12, boxShadow: '0 4px 14px rgba(0,0,0,.4)'}}>
+          Scopri il Velo Compensativo ›
+        </div>
+      )}
+      {chunksFor(f).map((c, i) => (
+        <Sequence key={i} from={c.from} durationInFrames={c.to - c.from} layout="none">
+          <Caption c={c} />
+        </Sequence>
+      ))}
+    </AbsoluteFill>
+  );
+};
+
+const FinalAd: React.FC = () => (
+  <AbsoluteFill style={{backgroundColor: '#000'}}>
+    <div style={{position: 'absolute', left: 0, top: 0, width: W, height: H, transform: `scale(${FS})`, transformOrigin: '0 0',
+      fontFamily: "'DejaVu Sans', Arial, sans-serif", overflow: 'hidden'}}>
+      {plan.frames.map((f) => {
+        const [a, b] = range(f);
+        const from = Math.round(a * FPS);
+        const dur = Math.round(b * FPS) - from;
+        return (
+          <Sequence key={f.id} from={from} durationInFrames={dur}>
+            <FinalShot f={f} />
+          </Sequence>
+        );
+      })}
+    </div>
+    {voices.lines.map((l) => (
+      <Sequence key={l.id} from={Math.round(l.start * FPS)} layout="none">
+        <Audio src={staticFile(`voices/${l.id}.wav`)} />
+      </Sequence>
+    ))}
+  </AbsoluteFill>
+);
+
 const total = Math.round(voices.total * FPS);
 
 export const Root: React.FC = () => (
-  <Composition id="Animatic" component={Animatic} durationInFrames={total} fps={FPS} width={W} height={H} />
+  <>
+    <Composition id="Animatic" component={Animatic} durationInFrames={total} fps={FPS} width={W} height={H} />
+    <Composition id="FinalAd" component={FinalAd} durationInFrames={total} fps={FPS} width={FW} height={FH} />
+  </>
 );
