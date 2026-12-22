@@ -1,10 +1,10 @@
 """Pulisce le battute TTS (voices/*.mp3) -> voices/proc/*.wav e calcola la nuova timeline.
 Uso: python3 voices/process_voices.py  (da storyboard/plemora)"""
 import json, subprocess
-TEMPO = {'capello_crespo': 1.05, 'mea_18': 1.15, 'capello_scienziato': 1.13,
+TEMPO = {'capello_crespo': 1.15, 'mea_18': 1.15, 'capello_scienziato': 1.12,
          'maschera': 1.12, 'glicerina': 1.12, 'dimeticone': 1.1}
 LEAD, GAP, TAIL = 0.12, 0.25, 0.22          # secondi
-EXTRA = {'F01': -0.12, 'F04': 0.6, 'F13': 0.5, 'F16': 1.6}   # respiro per SFX / titoli / CTA
+EXTRA = {'F01': -0.12, 'F04': 0.6, 'F13': 0.5, 'F16': 0.9}   # respiro per SFX / titoli / CTA
 
 def dur(p):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
