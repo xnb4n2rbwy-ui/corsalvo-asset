@@ -5,6 +5,7 @@ import {
 } from 'remotion';
 import plan from '../../plan.json';
 import voices from '../../voices/lines.json';
+import sfxList from '../../audio/sfx_list.json';
 
 // Animatic of the storyboard: every keyframe held for its time range from the voice
 // timeline (voices/lines.json), with a slow push-in, crossfades, running timecode,
@@ -35,7 +36,7 @@ const parseDialogue = (f: Frame): Line[] => {
   const re = /(?:([A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 \-]*?):\s*)?«([^»]+)»/g;
   let m: RegExpExecArray | null;
   const fallback = NAMES[f.characters.find((c) => c !== 'proprietaria' && c !== 'phon') ?? f.characters[0]] ?? '';
-  while ((m = re.exec(f.dialogue))) out.push({speaker: (m[1] ?? fallback).trim(), text: m[2].trim()});
+  while ((m = re.exec(f.dialogue))) out.push({speaker: (m[1] ?? fallback).trim(), text: m[2].replace(/\s*\([^)]*\)/g, '').trim()});
   return out;
 };
 
@@ -164,38 +165,166 @@ const Animatic: React.FC = () => (
 );
 
 
-// ---------- Final ad: animated clips (anim/clips) with hard cuts, voices, captions, overlays, CTA ----------
+// ---------- Final ad: animated clips (anim/clips) with cuts, voices, music, SFX, captions, motion graphics ----------
 const FS = 1.5; // final is rendered at 720x1280; the 480x854 layout is scaled up (text stays sharp)
 const FW = 720;
 const FH = 1280;
-
-const FinalShot: React.FC<{f: Frame}> = ({f}) => {
+const GOLD = '#f3d48a';
+const STROKE = '0 2px 0 #000, 0 0 10px rgba(0,0,0,.85), 2px 2px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000';
+const CLIP_LEN: Record<string, number> = {F01: 4.04, F02: 5.04, F03: 9.04, F04: 5.04, F05: 9.04, F06: 12.04, F07: 9.04, F08: 7.04,
+  F09: 7.04, F10: 5.04, F11: 8.04, F12: 10.04, F13: 8.04, F14: 8.04, F15: 4.04, F16: 10.04};
+const FLASH = new Set(['F04', 'F06', 'F12', 'F16']);
+// Cutaway inserts (B-roll) played over the shot while the voice keeps going: [start s, length s].
+const INSERTS: Record<string, [string, number, number]> = {
+  F03: ['I03', 3.3, 3.0], F06: ['I06', 2.2, 3.6], F09: ['I09', 3.0, 2.9], F12: ['I12', 5.6, 3.0],
+};
+const Insert: React.FC<{name: string; len: number}> = ({name, len}) => {
   const frame = useCurrentFrame();
-  const ov = OVERLAYS[f.id];
-  const ovIn = interpolate(frame, [12, 24], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const n = Math.round(len * FPS);
+  const op = interpolate(frame, [0, 4, n - 4, n], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const z = interpolate(frame, [0, n], [1.08, 1.0]);
   return (
-    <AbsoluteFill style={{backgroundColor: '#000'}}>
-      <OffthreadVideo src={staticFile(`clips/${f.id}.mp4`)} muted style={{width: W, height: H, objectFit: 'cover'}} />
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 55%, rgba(0,0,0,.45) 100%)'}} />
-      {ov && (
-        <div style={{position: 'absolute', left: 18, right: 18, top: ov.small ? 40 : 110, opacity: ovIn, textAlign: 'center',
-          fontSize: ov.small ? 11 : 24, fontWeight: ov.small ? 600 : 900, color: ov.small ? '#e8e1cf' : '#fff',
-          letterSpacing: ov.small ? 0 : 1, textShadow: '0 2px 6px rgba(0,0,0,.9)'}}>{ov.text}</div>
-      )}
-      {f.id === 'F16' && (
-        <div style={{position: 'absolute', left: 60, right: 60, bottom: 74, opacity: ovIn, textAlign: 'center', background: '#2f5d3a',
-          color: '#fff', fontWeight: 800, fontSize: 18, padding: '12px 0', borderRadius: 12, boxShadow: '0 4px 14px rgba(0,0,0,.4)'}}>
-          Scopri il Velo Compensativo ›
-        </div>
-      )}
-      {chunksFor(f).map((c, i) => (
-        <Sequence key={i} from={c.from} durationInFrames={c.to - c.from} layout="none">
-          <Caption c={c} />
-        </Sequence>
-      ))}
+    <AbsoluteFill style={{opacity: op, transform: `scale(${z})`}}>
+      <OffthreadVideo src={staticFile(`clips/${name}.mp4`)} startFrom={6} muted style={{width: W, height: H, objectFit: 'cover'}} />
     </AbsoluteFill>
   );
 };
+
+// Word-by-word karaoke caption, no speaker label.
+const WordCaption: React.FC<{c: Chunk}> = ({c}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const pop = spring({frame, fps, config: {damping: 13, stiffness: 200}});
+  const words = c.text.split(' ');
+  const span = Math.max(1, c.to - c.from - 6);
+  const active = Math.min(words.length - 1, Math.floor((frame / span) * words.length));
+  return (
+    <div style={{position: 'absolute', left: 20, right: 20, top: H * 0.62, textAlign: 'center',
+      transform: `translateY(${(1 - pop) * 14}px) scale(${0.85 + 0.15 * pop})`, opacity: pop}}>
+      <div style={{fontSize: 28, lineHeight: 1.2, fontWeight: 900, color: '#fff', textShadow: STROKE}}>
+        {words.map((w, i) => (
+          <span key={i} style={{display: 'inline-block', margin: '0 6px', color: i === active ? GOLD : '#fff',
+            transform: `scale(${i === active ? 1.06 : 1})`}}>{w}</span>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+const Pill: React.FC<{text: string; at: number}> = ({text, at}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const p = spring({frame: frame - at, fps, config: {damping: 10, stiffness: 160}});
+  if (frame < at) return null;
+  return (
+    <div style={{position: 'absolute', left: 0, right: 0, top: 150, textAlign: 'center'}}>
+      <span style={{display: 'inline-block', transform: `scale(${p}) rotate(${(1 - p) * -8}deg)`, background: GOLD, color: '#2b1f10',
+        fontWeight: 900, fontSize: 30, padding: '6px 18px', borderRadius: 14, boxShadow: '0 6px 18px rgba(0,0,0,.45)', letterSpacing: 1}}>{text}</span>
+    </div>
+  );
+};
+
+const TitleWords: React.FC<{text: string}> = ({text}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const words = text.split(' ');
+  const line = interpolate(frame, [10 + words.length * 4, 30 + words.length * 4], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <div style={{position: 'absolute', left: 16, right: 16, top: 104, textAlign: 'center'}}>
+      <div style={{fontSize: 25, fontWeight: 900, color: '#fff', letterSpacing: 1, textShadow: STROKE}}>
+        {words.map((w, i) => {
+          const p = spring({frame: frame - 8 - i * 4, fps, config: {damping: 12, stiffness: 180}});
+          return <span key={i} style={{display: 'inline-block', margin: '0 5px', opacity: p, transform: `translateY(${(1 - p) * 18}px) scale(${0.7 + 0.3 * p})`,
+            color: w === '·' ? GOLD : '#fff'}}>{w}</span>;
+        })}
+      </div>
+      <div style={{height: 4, margin: '6px auto 0', width: `${line * 70}%`, background: GOLD, borderRadius: 2}} />
+    </div>
+  );
+};
+
+const EndCard: React.FC = () => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const at = 18;
+  const p = spring({frame: frame - at, fps, config: {damping: 11, stiffness: 150}});
+  const pulse = frame > at + 20 ? 1 + 0.04 * Math.sin((frame - at) / 5) : 1;
+  const bob = Math.sin(frame / 4) * 5;
+  const brand = interpolate(frame, [4, 22], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 46, textAlign: 'center', opacity: brand,
+        fontSize: 30, fontWeight: 900, color: '#fff', letterSpacing: interpolate(brand, [0, 1], [14, 6]), textShadow: '0 2px 10px rgba(0,0,0,.6)'}}>PLEMORA</div>
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 128, textAlign: 'center', opacity: p, color: GOLD, fontSize: 22,
+        transform: `translateY(${bob}px)`, textShadow: '0 2px 6px rgba(0,0,0,.8)'}}>▼</div>
+      <div style={{position: 'absolute', left: 56, right: 56, bottom: 70, textAlign: 'center', background: '#2f5d3a', color: '#fff',
+        fontWeight: 800, fontSize: 18, padding: '13px 0', borderRadius: 14, boxShadow: '0 6px 18px rgba(0,0,0,.45)', border: `2px solid ${GOLD}`,
+        opacity: p, transform: `translateY(${(1 - p) * 40}px) scale(${pulse})`}}>
+        Scopri il Velo Compensativo ›
+      </div>
+    </>
+  );
+};
+
+const FinalShot: React.FC<{f: Frame; dur: number}> = ({f, dur}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const slack = Math.max(0, Math.floor((CLIP_LEN[f.id] - dur / FPS - 0.05) * FPS));
+  const trimIn = Math.min(8, slack); // skip the still-looking first frames of each clip
+  const punch = 1 + 0.07 * (1 - spring({frame, fps, config: {damping: 20, stiffness: 140}}));
+  const drift = interpolate(frame, [0, dur], [1, 1.035]);
+  let sx = 0, sy = 0;
+  const shakeOn = (f.id === 'F04' && frame < 40) || (f.id === 'F01' && frame < 30) || (f.id === 'F11' && frame > 4 * FPS && frame < 6 * FPS);
+  if (shakeOn) { sx = Math.sin(frame * 2.1) * 4; sy = Math.cos(frame * 2.7) * 3; }
+  const flash = FLASH.has(f.id) ? interpolate(frame, [0, 7], [0.55, 0], {extrapolateRight: 'clamp'}) : 0;
+  const chunks = chunksFor(f);
+  const meaChunk = f.id === 'F06' ? chunks.find((c) => c.text.includes('18-MEA')) : undefined;
+  const citeIn = interpolate(frame, [10, 26], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
+      <AbsoluteFill style={{transform: `translate(${sx}px, ${sy}px) scale(${punch * drift})`}}>
+        <OffthreadVideo src={staticFile(`clips/${f.id}.mp4`)} startFrom={trimIn} muted style={{width: W, height: H, objectFit: 'cover'}} />
+      </AbsoluteFill>
+      {INSERTS[f.id] && (
+        <Sequence from={Math.round(INSERTS[f.id][1] * FPS)} durationInFrames={Math.round(INSERTS[f.id][2] * FPS)} layout="none">
+          <Insert name={INSERTS[f.id][0]} len={INSERTS[f.id][2]} />
+        </Sequence>
+      )}
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(0,0,0,.38) 100%)'}} />
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(0,0,0,.45) 100%)'}} />
+      {f.id === 'F06' && (
+        <div style={{position: 'absolute', left: 14, right: 14, top: 40, textAlign: 'center', opacity: citeIn,
+          transform: `translateX(${(1 - citeIn) * -30}px)`, fontSize: 11, fontWeight: 600, color: '#e8e1cf', textShadow: '0 2px 6px rgba(0,0,0,.9)'}}>
+          Tokunaga et al. – 18-MEA and hair appearance · PubMed 20447366
+        </div>
+      )}
+      {meaChunk && <Pill text="18-MEA" at={meaChunk.from} />}
+      {f.id === 'F13' && <TitleWords text="VELO COMPENSATIVO™ · IDRATA E SIGILLA" />}
+      {f.id === 'F16' && <EndCard />}
+      {chunks.map((c, i) => (
+        <Sequence key={i} from={c.from} durationInFrames={Math.max(1, c.to - c.from)} layout="none">
+          <WordCaption c={c} />
+        </Sequence>
+      ))}
+      {flash > 0 && <AbsoluteFill style={{backgroundColor: '#fff', opacity: flash}} />}
+    </AbsoluteFill>
+  );
+};
+
+// Music ducks under the voices.
+const VOICE_IV = voices.lines.map((l) => [l.start * FPS, (l.start + l.dur_proc) * FPS] as [number, number]);
+const TOTAL_F = Math.round(voices.total * FPS);
+const musicVolume = (f: number) => {
+  let d = Infinity;
+  for (const [a, b] of VOICE_IV) d = Math.min(d, f < a ? a - f : f > b ? f - b : 0);
+  const duck = interpolate(d, [0, 10], [0.09, 0.2], {extrapolateRight: 'clamp'});
+  const end = interpolate(f, [TOTAL_F - 75, TOTAL_F - 50, TOTAL_F - 12, TOTAL_F], [1, 1.6, 1.6, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const start = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
+  return duck * end * start;
+};
+
+type Sfx = [string, number, string, string, number, number];
+const SCENE_CUTS = plan.frames.filter((f, i) => i > 0 && f.scene !== plan.frames[i - 1].scene).map((f) => f.id);
 
 const FinalAd: React.FC = () => (
   <AbsoluteFill style={{backgroundColor: '#000'}}>
@@ -207,14 +336,25 @@ const FinalAd: React.FC = () => (
         const dur = Math.round(b * FPS) - from;
         return (
           <Sequence key={f.id} from={from} durationInFrames={dur}>
-            <FinalShot f={f} />
+            <FinalShot f={f} dur={dur} />
           </Sequence>
         );
       })}
     </div>
+    <Audio src={staticFile('music/bed.mp3')} volume={musicVolume} />
     {voices.lines.map((l) => (
       <Sequence key={l.id} from={Math.round(l.start * FPS)} layout="none">
         <Audio src={staticFile(`voices/${l.id}.wav`)} />
+      </Sequence>
+    ))}
+    {(sfxList as Sfx[]).filter((x) => x[0] !== 'CUT').map(([fid, off, name, , , vol], i) => (
+      <Sequence key={`s${i}`} from={Math.round((TL[fid].start + off) * FPS)} layout="none">
+        <Audio src={staticFile(`sfx/${name}.mp3`)} volume={vol} />
+      </Sequence>
+    ))}
+    {SCENE_CUTS.map((fid) => (
+      <Sequence key={`c${fid}`} from={Math.max(0, Math.round(TL[fid].start * FPS) - 6)} layout="none">
+        <Audio src={staticFile('sfx/soft_whoosh.mp3')} volume={0.25} />
       </Sequence>
     ))}
   </AbsoluteFill>
