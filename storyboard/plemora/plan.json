@@ -4,7 +4,7 @@
     "aspect_ratio": "9:16",
     "board_resolution": "480x854",
     "fps_target": 30,
-    "duration_target_s": 110.0
+    "duration_target_s": 108.9
   },
   "product_reference": "assets/plemora/flacone-60ml-riferimento.png (flacone ambrato 60 ml, contagocce, ghiera oro, etichetta crema con fascia verde)",
   "style": "Premium stylized 3D animated feature-film look, cinematic lighting with soft rim light, shallow depth of field, realistic hair-fiber micro texture, expressive exaggerated facial acting, sophisticated not childish haircare-brand aesthetic, palette of sage green, warm cream, amber glass and brushed gold accents, vertical 9:16 composition, no captions, no watermark",
@@ -111,7 +111,7 @@
       "id": "F07",
       "scene": 5,
       "beat": "ROOT CAUSE",
-      "t": "0:39.3-0:48.0",
+      "t": "0:39.3-0:46.7",
       "characters": [
         "mea_18"
       ],
@@ -125,13 +125,13 @@
       "id": "F08",
       "scene": 5,
       "beat": "ROOT CAUSE",
-      "t": "0:48.0-0:54.6",
+      "t": "0:46.7-0:53.5",
       "characters": [
         "mea_18"
       ],
       "shot": "Piano medio, stesso set rovinato",
       "visual": "Lo stesso 18-MEA con l'impermeabile strappato e sbiadito, circondato da gocce di decolorante e flaconi di trattamenti chimici; scrolla le spalle sconsolato.",
-      "dialogue": "«Ma dopo tutte queste decolorazioni e trattamenti chimici… Beh, guarda come sono ridotto!»",
+      "dialogue": "«Ma dopo tutte queste decolorazioni e trattamenti chimici… Beh, guarda come sono ridotta!»",
       "sfx": "sfrigolio chimico, stoffa che si strappa",
       "prompt": "The same tiny golden character now with his yellow raincoat torn, faded and full of holes, shrugging sadly, surrounded by drops of bleach and small chemical treatment bottles, cracked rough microscopic cuticle scales, dimmer desaturated light"
     },
@@ -139,7 +139,7 @@
       "id": "F09",
       "scene": 6,
       "beat": "AHA MOMENT",
-      "t": "0:54.6-1:01.5",
+      "t": "0:53.5-1:00.4",
       "characters": [
         "capello_scienziato"
       ],
@@ -153,7 +153,7 @@
       "id": "F10",
       "scene": 6,
       "beat": "AHA MOMENT",
-      "t": "1:01.5-1:06.2",
+      "t": "1:00.4-1:05.0",
       "characters": [
         "proprietaria",
         "capello_crespo"
@@ -168,7 +168,7 @@
       "id": "F11",
       "scene": 7,
       "beat": "NEW OPPORTUNITY",
-      "t": "1:06.2-1:13.5",
+      "t": "1:05.0-1:12.4",
       "characters": [
         "maschera",
         "capello_crespo",
@@ -184,7 +184,7 @@
       "id": "F12",
       "scene": 8,
       "beat": "UNIQUE MECHANISM",
-      "t": "1:13.5-1:22.6",
+      "t": "1:12.4-1:21.4",
       "characters": [
         "glicerina",
         "dimeticone",
@@ -200,7 +200,7 @@
       "id": "F13",
       "scene": 8,
       "beat": "UNIQUE MECHANISM",
-      "t": "1:22.6-1:29.9",
+      "t": "1:21.4-1:28.7",
       "characters": [
         "glicerina",
         "dimeticone",
@@ -217,7 +217,7 @@
       "id": "F14",
       "scene": 9,
       "beat": "DEMONSTRATION",
-      "t": "1:29.9-1:37.1",
+      "t": "1:28.7-1:36.0",
       "characters": [
         "proprietaria"
       ],
@@ -231,7 +231,7 @@
       "id": "F15",
       "scene": 9,
       "beat": "FUTURE PACING",
-      "t": "1:37.1-1:40.5",
+      "t": "1:36.0-1:39.3",
       "characters": [
         "capello_crespo_after",
         "proprietaria"
@@ -246,7 +246,7 @@
       "id": "F16",
       "scene": 10,
       "beat": "CTA",
-      "t": "1:40.5-1:50.0",
+      "t": "1:39.3-1:48.9",
       "characters": [
         "capello_crespo_after"
       ],

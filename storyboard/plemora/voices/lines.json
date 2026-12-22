@@ -12,8 +12,9 @@
    "engine": "elevenlabs api eleven_v4"
   },
   "mea_18": {
-   "name": "Pixie",
-   "id": "0178ef57-ada4-43d9-992b-8d9221045bb4"
+   "name": "Carlotta (ElevenLabs Voice Library)",
+   "id": "Z9LM7NBnQ8aOZKIXkd5S",
+   "engine": "elevenlabs api eleven_v4"
   },
   "glicerina": {
    "name": "Skye",
@@ -105,25 +106,27 @@
    "id": "F07",
    "speaker": "mea_18",
    "text": "Piacere! Sono il tuo impermeabile naturale. Aiuto i tuoi capelli a scorrere gli uni sugli altri, senza creare troppo attrito.",
-   "job_id": "fad560d9-905b-4873-b050-5ef691bfc64c",
    "file": "F07.mp3",
-   "dur": 9.8,
+   "dur": 8.36,
    "tempo": 1.15,
-   "dur_proc": 8.428,
+   "dur_proc": 7.12,
    "start": 39.4,
-   "engine": "elevenlabs"
+   "engine": "elevenlabs-api-eleven_v4",
+   "old_dur_proc": 8.428,
+   "tts_text": "[cheerful] Piacere! Sono il tuo impermeabile naturale. Aiuto i tuoi capelli a scorrere gli uni sugli altri, senza creare troppo attrito."
   },
   {
    "id": "F08",
    "speaker": "mea_18",
-   "text": "Ma dopo tutte queste decolorazioni e trattamenti chimici… Beh, guarda come sono ridotto!",
-   "job_id": "d9b5273c-0a2e-4ee9-a42b-94768d42d5fe",
+   "text": "Ma dopo tutte queste decolorazioni e trattamenti chimici… Beh, guarda come sono ridotta!",
    "file": "F08.mp3",
-   "dur": 7.24,
+   "dur": 7.63,
    "tempo": 1.15,
-   "dur_proc": 6.228,
-   "start": 48.168,
-   "engine": "elevenlabs"
+   "dur_proc": 6.395,
+   "start": 46.86,
+   "engine": "elevenlabs-api-eleven_v4",
+   "old_dur_proc": 6.228,
+   "tts_text": "[sad] Ma dopo tutte queste decolorazioni e trattamenti chimici… [sighs] Beh, guarda come sono ridotta!"
   },
   {
    "id": "F09",
@@ -133,7 +136,7 @@
    "dur": 7.47,
    "tempo": 1.12,
    "dur_proc": 6.538,
-   "start": 54.736,
+   "start": 53.595,
    "engine": "elevenlabs-api-eleven_v4",
    "tts_text": "[serious] Quando questo rivestimento si deteriora, la superficie può diventare più ruvida e i capelli più difficili da disciplinare."
   },
@@ -145,7 +148,7 @@
    "dur": 5.33,
    "tempo": 1.15,
    "dur_proc": 4.336,
-   "start": 61.614,
+   "start": 60.473,
    "engine": "elevenlabs-api-eleven_v4",
    "tts_text": "[knowingly] Adesso capisci perché appena mi asciughi le tue dita tornano a incastrarsi sulle mie punte?"
   },
@@ -158,7 +161,7 @@
    "dur": 5.64,
    "tempo": 1.12,
    "dur_proc": 3.764,
-   "start": 66.29,
+   "start": 65.149,
    "engine": "elevenlabs"
   },
   {
@@ -169,7 +172,7 @@
    "dur": 3.71,
    "tempo": 1.15,
    "dur_proc": 2.998,
-   "start": 70.304,
+   "start": 69.163,
    "engine": "elevenlabs-api-eleven_v4",
    "tts_text": "[panicked] Sì, ma adesso che arriva il phon… chi mi aiuta?!"
   },
@@ -182,7 +185,7 @@
    "dur": 2.35,
    "tempo": 1.12,
    "dur_proc": 2.064,
-   "start": 73.642,
+   "start": 72.501,
    "engine": "elevenlabs"
   },
   {
@@ -194,7 +197,7 @@
    "dur": 7.39,
    "tempo": 1.1,
    "dur_proc": 6.396,
-   "start": 75.956,
+   "start": 74.815,
    "engine": "elevenlabs"
   },
   {
@@ -205,7 +208,7 @@
    "dur": 7.39,
    "tempo": 1.12,
    "dur_proc": 6.474,
-   "start": 82.692,
+   "start": 81.551,
    "engine": "elevenlabs-api-eleven_v4",
    "tts_text": "[warmly] È così che funziona il Velo Compensativo di Plemora. Due azioni che lavorano insieme. Idrata e sigilla."
   },
@@ -217,7 +220,7 @@
    "dur": 8.12,
    "tempo": 1.15,
    "dur_proc": 6.891,
-   "start": 90.006,
+   "start": 88.865,
    "engine": "elevenlabs-api-eleven_v4",
    "tts_text": "[friendly] Tutto quello che devi fare è applicarlo sulle lunghezze e sulle punte dopo la doccia, senza risciacquare. Poi asciugami come fai sempre."
   },
@@ -229,7 +232,7 @@
    "dur": 3.71,
    "tempo": 1.15,
    "dur_proc": 3.006,
-   "start": 97.237,
+   "start": 96.096,
    "engine": "elevenlabs-api-eleven_v4",
    "tts_text": "[playful] Ehi… quello puoi anche lasciarlo a casa oggi."
   },
@@ -241,7 +244,7 @@
    "dur": 9.72,
    "tempo": 1.15,
    "dur_proc": 8.314,
-   "start": 100.583,
+   "start": 99.442,
    "engine": "elevenlabs-api-eleven_v4",
    "tts_text": "[confident] Quindi, prima di comprare l'ennesima maschera… Clicca qui sotto e scopri come funziona il Velo Compensativo di Plemora. [warmly] E fidati… te lo sto chiedendo io."
   }
@@ -280,55 +283,55 @@
   {
    "id": "F07",
    "start": 39.28,
-   "end": 48.048
+   "end": 46.74
   },
   {
    "id": "F08",
-   "start": 48.048,
-   "end": 54.616
+   "start": 46.74,
+   "end": 53.475
   },
   {
    "id": "F09",
-   "start": 54.616,
-   "end": 61.494
+   "start": 53.475,
+   "end": 60.353
   },
   {
    "id": "F10",
-   "start": 61.494,
-   "end": 66.17
+   "start": 60.353,
+   "end": 65.029
   },
   {
    "id": "F11",
-   "start": 66.17,
-   "end": 73.522
+   "start": 65.029,
+   "end": 72.381
   },
   {
    "id": "F12",
-   "start": 73.522,
-   "end": 82.572
+   "start": 72.381,
+   "end": 81.431
   },
   {
    "id": "F13",
-   "start": 82.572,
-   "end": 89.886
+   "start": 81.431,
+   "end": 88.745
   },
   {
    "id": "F14",
-   "start": 89.886,
-   "end": 97.117
+   "start": 88.745,
+   "end": 95.976
   },
   {
    "id": "F15",
-   "start": 97.117,
-   "end": 100.463
+   "start": 95.976,
+   "end": 99.322
   },
   {
    "id": "F16",
-   "start": 100.463,
-   "end": 110.017
+   "start": 99.322,
+   "end": 108.876
   }
  ],
- "total": 110.017,
+ "total": 108.876,
  "cloned_voice": {
   "name": "Plemora - Capello protagonista",
   "id": "25270780-ad94-4998-ba91-9502a5e0bd87",
